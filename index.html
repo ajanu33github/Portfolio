@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anupriya | Portfolio</title>
+   <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/dd6c32477a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div id="header">
+    <nav>
+      <h2>AJ</h2>
+      <ul id="sidemenu">
+        <li><a href="#header">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+      </ul>
+      <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+    </nav>
+
+    <div class="header-content">
+      <div class="header-text">
+        <p>Full Stack Developer | MCA Student</p>
+        <h1>Hi, I'm <span>Anupriya</span><br>from India</h1>
+        <p>I’m a passionate MCA student specializing in Software Development in Java.  
+        I love transforming creative ideas into digital experiences that inspire users.</p>
+        <a href="Anupriya Resume.pdf" class="btn" download>📄 Download Resume</a>
+      </div>
+      <div class="header-img">
+        <img src="self1.jpg" alt="Anupriya">
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h1 class="sub-title">About Me</h1>
+    <div class="row">
+      <div class="about-col-2">
+        <p>Hello! I’m Anupriya, an enthusiastic and detail-oriented MCA student with a strong foundation in Software Development in Java. I have a passion for creating beautiful and functional digital experiences, and I enjoy working on projects that challenge my creativity and technical skills.</p>
+        <p>During my studies, I have gained practical experience in frontend and backend development, including HTML, CSS, JavaScript, React.js, PHP, Node.js, and MySQL. I also have proficiency in  Java, Python, and C++, and I use tools like VS Code, GitHub, and Excel to manage projects efficiently.</p>
+        <p>My goal is to deliver user-friendly, modern, and responsive web applications while keeping a keen eye on UI/UX design principles. I am continuously learning and exploring new technologies to enhance my skillset and provide innovative solutions.</p>
+
+        <div class="tab-titles">
+          <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+          <p class="tab-links" onclick="opentab('Education')">Education</p>
+          <p class="tab-links" onclick="opentab('Projects')">Projects</p>
+          <p class="tab-links" onclick="opentab('Achievements')">Achievements</p>
+        </div>
+
+        <div class="tab-contents active-tab" id="skills">
+          <ul>
+            <li><span>Frontend</span> — HTML, CSS, JavaScript, React.js</li>
+            <li><span>Backend</span> — PHP, Node.js </li>
+            <li><span>Database</span> — MySQL, Postgres</li>
+            <li><span>Languages</span> — Python, Java, C++</li>
+            <li><span>Tools</span> — GitHub, VS Code, Excel</li>
+          </ul>
+        </div>
+        <div class="tab-contents" id="Education">
+          <ul>
+            <li><span>2024–26</span> MCA – Banasthali Vidyapith (9.29)</li>
+            <li><span>2020–23</span> BCA – BRABU (85.37%)</li>
+            <li><span>2018–20</span> 12th PCM – Shanti Niketan (74.2%)</li>
+          </ul>
+        </div>
+        <div class="tab-contents" id="Projects">
+          <ul>
+            <li><span>E-Campus Web Application</span> — Dynamic platform for student form submissions (HTML, CSS, JS, PHP, MySQL)</li>
+            <li><span>Chatbot Application</span> — Automated Q&A bot with Gemini API & JS</li>
+          </ul>
+        </div>
+        <div class="tab-contents" id="Achievements">
+          <ul>
+            <li>🏅 Best Volunteer Award (NSS)</li>
+            <li>🏆 Winner – National Youth Festival</li>
+            <li>💬 100+ coding problems solved, Bronze Badge in CodeChef</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <h1 class="sub-title">My Services</h1>
+    <div class="services-list">
+      <div>
+        <i class="fa-solid fa-code"></i>
+        <h2>Software Development</h2>
+        <p>Creating responsive and user-friendly websites.</p>
+      </div>
+      <div>
+        <i class="fa-solid fa-crop"></i>
+        <h2>UI/UX Design</h2>
+        <p>Designing intuitive interfaces for better experience.</p>
+      </div>
+      <div>
+        <i class="fa-brands fa-app-store"></i>
+        <h2>App Design</h2>
+        <p>Interactive and creative mobile app designs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio">
+    <h1 class="sub-title">My Work</h1>
+    <div class="work-list">
+      <div class="work">
+        <img src="E-campus.jpg" alt="work1">
+        <div class="layer"><h3>E-Campus Web App</h3><p>Digital platform for student forms & admin panel.</p></div>
+      </div>
+      <div class="work">
+        <img src="Chatbot.jpg" alt="work2">
+        <div class="layer"><h3>Chatbot Application</h3><p>AI chatbot with Gemini API.</p></div>
+      </div>
+      <div class="work">
+        <img src="Netflix.jpg" alt="work3">
+        <div class="layer"><h3>UI/UX Projects</h3><p>Streaming Platform User Interface.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h1 class="sub-title">Contact Me</h1>
+    <div class="row">
+      <div class="contact-left">
+        <p><i class="fa-solid fa-paper-plane"></i> anupriyaj540@gmail.com</p>
+        <p><i class="fa-solid fa-square-phone"></i> 7764088233</p>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/login.php/"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/in/anupriya-jha-b37840226/"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#"><i class="fa-brands fa-telegram"></i></a>
+        </div>
+      </div>
+      <div class="contact-right">
+        <form action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="e1393620-32f5-45d6-94b0-66afab5622c0">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="email" name="email" placeholder="Your Email" required>
+          <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <div class="copyright">© 2025 | Made with ❤️ by Anupriya</div>
+
+  <script>
+    function opentab(tabname){
+      var tablinks=document.getElementsByClassName("tab-links");
+      var tabcontents=document.getElementsByClassName("tab-contents");
+      for(let link of tablinks){link.classList.remove("active-link");}
+      for(let content of tabcontents){content.classList.remove("active-tab");}
+      event.currentTarget.classList.add("active-link");
+      document.getElementById(tabname).classList.add("active-tab");
+    }
+    var sidemenu=document.getElementById("sidemenu");
+    var headerContent = document.querySelector(".header-content");
+    var barsIcon = document.querySelector(".fa-bars");
+    function openmenu(){sidemenu.style.right="0";headerContent.classList.add("menu-open"); barsIcon.classList.add("hide"); }
+    function closemenu(){sidemenu.style.right="-250px"; headerContent.classList.remove("menu-open"); barsIcon.classList.remove("hide"); }
+  </script>
+</body>
+</html>
